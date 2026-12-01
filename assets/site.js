@@ -69,7 +69,7 @@
   function dip() { hairs.forEach(function (h) { h.ink = 1; }); showInk(); }
 
   var st = null;   // current stroke state
-  function down(x, y) { st = { x: x, y: y, r: 0.2, last: performance.now(), still: 0 }; hairs.forEach(function (h) { h.px = null; }); dab(x, y, 0.35); }
+  function down(x, y) { st = { x: x, y: y, r: 0.2, last: performance.now(), still: 0 }; var R0 = SIZES[brush] * W * dpr * 0.2; hairs.forEach(function (h) { h.px = x * W * dpr + h.ox * R0; h.py = y * W * dpr + h.oy * R0; }); dab(x, y, 0.35); }
 
   function dab(x, y, press) {           // a soft press where the brush lands or pauses
     var R = SIZES[brush] * W * dpr * press, c = COLORS[color], k = inkLevel();
@@ -122,6 +122,7 @@
   canvas.addEventListener("pointermove", function (e) {
     if (!drawing) return;
     var evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [e];
+    if (!evs.length) evs = [e];
     evs.forEach(function (ev) { var p = pos(ev), now = performance.now(); move(p[0], p[1], now - st.last); st.last = now; rec("m", p); });
     armStill();
   });
