@@ -2,7 +2,7 @@
 
 Linchi is an iPhone app for writing Chinese characters as brush calligraphy with a fingertip. Five brushes, an inkstone and four kinds of paper: ink drains hair by hair, dry brushes leave flying white, and pausing lets the ink bleed into the sheet.
 
-[Website](https://sona-orbit.github.io/linchi/) · [How to use](https://sona-orbit.github.io/linchi/guide/) · [Privacy](https://sona-orbit.github.io/linchi/privacy/)
+[Website](https://sonaorbit.app/linchi/) · [How to use](https://sonaorbit.app/linchi/guide/) · [Privacy](https://sonaorbit.app/linchi/privacy/)
 
 ## Features
 
@@ -16,7 +16,7 @@ Linchi is an iPhone app for writing Chinese characters as brush calligraphy with
 
 ## About this repository
 
-- Source of the Linchi website, live at https://sona-orbit.github.io/linchi/
+- Source of the Linchi website, live at https://sonaorbit.app/linchi/
 - Home, guide and privacy pages in ten languages (English, 繁體中文, 简体中文, 日本語, 한국어, Español, Français, Deutsch, Português do Brasil, Tiếng Việt).
 - Plain static HTML, CSS and a little JavaScript; this repository holds only the generated site.
 - Made by Sona Orbit. Issues and pull requests are closed; please use "Report a problem" in the app's settings.
